@@ -60,3 +60,15 @@ OTNAY adalah ruang refleksi dan tempat pulang.
 
 Yang dijaga bukan cuma kualitas tulisan.
 Yang dijaga adalah hubungan dengan pembaca.
+
+## Contributing
+
+Contributions are welcome — please read [CONTRIBUTING.md](CONTRIBUTING.md) and our [Code of Conduct](CODE_OF_CONDUCT.md). Questions and ideas: [GitHub Discussions](https://github.com/SofyanEkaFebriyanto/otnay-agent/discussions).
+
+## Security
+
+Please report vulnerabilities privately — see [SECURITY.md](SECURITY.md).
+
+## License
+
+MIT — see [LICENSE](LICENSE).
